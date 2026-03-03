@@ -1,0 +1,531 @@
+/* Global Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --primary-bg: #000000;
+  /* Pure Black Background */
+  --secondary-bg: #121212;
+  /* Dark Gray Card Background */
+  --header-bg: #000000;
+  /* Pure Black Header (Seamless) */
+
+  --text-primary: #ffffff;
+  /* White Text */
+  --text-secondary: #b3b3b3;
+  /* Light Gray Text */
+  --text-light: #ffffff;
+
+  --accent-color: #e50914;
+  /* Netflix/Cinema Red */
+  --accent-hover: #b20710;
+
+  --border-color: #333333;
+  /* Dark Border */
+  --border-radius: 6px;
+  --nav-height: 64px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--primary-bg);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Header */
+.header-container {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--header-bg);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+  /* Stronger shadow instead of border */
+  color: var(--text-light);
+  border-bottom: none;
+  /* Removed gray line */
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  height: var(--nav-height);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex: 1;
+}
+
+.logo-text-bms {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  /* Red Logo Text */
+  cursor: pointer;
+  letter-spacing: -0.5px;
+}
+
+/* Search Bar */
+.search-bar-bms {
+  display: flex;
+  align-items: center;
+  background: #1a1a1a;
+  /* Darker Search Bar */
+  padding: 8px 16px;
+  border-radius: 4px;
+  width: 100%;
+  max-width: 500px;
+  border: 1px solid #333;
+}
+
+.search-icon {
+  color: #888;
+  margin-right: 10px;
+}
+
+.search-bar-bms input {
+  border: none;
+  background: transparent;
+  width: 100%;
+  outline: none;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.location-bms {
+  font-size: 0.9rem;
+  color: #ccc;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.location-bms:hover {
+  color: white;
+}
+
+.btn-signin {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-signin:hover {
+  background-color: var(--accent-hover);
+}
+
+/* Hero Carousel */
+.hero-carousel {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background: #000;
+  color: white;
+  margin-top: var(--nav-height);
+  overflow: hidden;
+}
+
+.carousel-content {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  z-index: 2;
+}
+
+.movie-info-hero {
+  flex: 1;
+  max-width: 600px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.movie-info-hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+.movie-info-hero p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #e5e7eb;
+}
+
+.btn-book-now {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-book-now:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+.movie-poster-hero img {
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  max-height: 350px;
+  border: 1px solid #333;
+}
+
+.carousel-control {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: 1px solid #444;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  transition: background 0.2s;
+}
+
+.carousel-control:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.carousel-control.prev {
+  left: 20px;
+}
+
+.carousel-control.next {
+  right: 20px;
+}
+
+.carousel-indicators {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+.indicator {
+  width: 10px;
+  height: 10px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.indicator.active {
+  background-color: var(--accent-color);
+  width: 12px;
+  height: 12px;
+}
+
+
+/* Movie Section (Home Page Grids) */
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.movie-section {
+  margin-bottom: 50px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.see-all {
+  color: var(--accent-color);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.movie-list-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.movie-list {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 5px;
+  scrollbar-width: none;
+}
+
+.movie-list::-webkit-scrollbar {
+  display: none;
+}
+
+.movie-card {
+  flex: 0 0 220px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  background: transparent;
+}
+
+.movie-card:hover {
+  transform: scale(1.02);
+}
+
+.movie-poster {
+  border-radius: 8px;
+  overflow: hidden;
+  height: 360px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  /* Stronger shadow for dark mode */
+  margin-bottom: 12px;
+  border: 1px solid #222;
+}
+
+.movie-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.movie-details h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--text-primary);
+}
+
+.movie-details p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.scroll-btn {
+  background: rgba(20, 20, 20, 0.8);
+  color: white;
+  border: 1px solid #333;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  position: absolute;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.scroll-btn:hover {
+  background: #333;
+}
+
+.scroll-btn.left {
+  left: -20px;
+}
+
+.scroll-btn.right {
+  right: -20px;
+}
+
+
+/* Auth Pages (Login/Signup) */
+.auth-page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: var(--nav-height);
+  /* Ensure header doesn't overlap centered content */
+  background: #000;
+}
+
+.auth-container {
+  background: #000;
+  /* Seamless Black as per user request */
+  padding: 50px 40px;
+  /* More padding */
+  border-radius: 12px;
+  /* box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8); */
+  /* Removed shadow to make it seamless */
+  width: 100%;
+  max-width: 480px;
+  /* Slightly wider */
+  text-align: center;
+  border: none;
+  /* Remove gray borders to keep it all black-ish */
+}
+
+.auth-container h2 {
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+  font-weight: 800;
+  font-size: 2rem;
+}
+
+.form-group {
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 16px;
+  /* Larger inputs */
+  border: 1px solid #333;
+  /* kept subtle border for visibility */
+  border-radius: 6px;
+  font-size: 1.05rem;
+  background-color: #050505;
+  /* Slightly lighter than black for input contrast */
+  color: var(--text-primary);
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  border-color: var(--accent-color);
+  outline: none;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+}
+
+.auth-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+
+/* Admin Dashboard & Forms - Align with Dark Theme */
+.movie-card-admin {
+  background: var(--secondary-bg);
+  border: 1px solid #333;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.admin-dashboard-container h2 {
+  color: var(--text-primary);
+}
+
+.location-filters {
+  background: #111 !important;
+  /* Very dark gray */
+  border: 1px solid #333 !important;
+}
+
+.location-filters h4 {
+  color: var(--text-primary) !important;
+}
+
+/* Movie Details Page */
+.movie-details-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  gap: 40px;
+  position: relative;
+  z-index: 10;
+}
+
+.movie-info {
+  color: var(--text-light);
+}

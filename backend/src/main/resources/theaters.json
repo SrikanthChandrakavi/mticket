@@ -1,0 +1,177 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "districts": [
+      {
+        "name": "Krishna",
+        "areas": [
+          {
+            "name": "Vijayawada",
+            "theaters": [
+              {
+                "name": "PVR Ripple",
+                "location": "Vijayawada",
+                "capacity": 300,
+                "type": "MULTIPLEX"
+              },
+              {
+                "name": "G3 Raj Yuvraj",
+                "location": "Vijayawada",
+                "capacity": 400,
+                "type": "SINGLE_SCREEN"
+              },
+              {
+                "name": "Laila Mall INOX",
+                "location": "Vijayawada",
+                "capacity": 250,
+                "type": "MULTIPLEX"
+              },
+              {
+                "name": "Power One Mall",
+                "location": "Vijayawada",
+                "capacity": 200,
+                "type": "MULTIPLEX"
+              },
+              {
+                "name": "Cinepolis",
+                "location": "Vijayawada",
+                "capacity": 350,
+                "type": "MULTIPLEX"
+              }
+            ]
+          },
+          {
+            "name": "Machilipatnam",
+            "theaters": [
+              {
+                "name": "Siri Venkata",
+                "location": "Machilipatnam",
+                "capacity": 300
+              },
+              {
+                "name": "Revathi",
+                "location": "Machilipatnam",
+                "capacity": 250
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Visakhapatnam",
+        "areas": [
+          {
+            "name": "Jagadamba Junction",
+            "theaters": [
+              {
+                "name": "Jagadamba",
+                "location": "Visakhapatnam",
+                "capacity": 500
+              },
+              {
+                "name": "Chitralaya",
+                "location": "Visakhapatnam",
+                "capacity": 300
+              }
+            ]
+          },
+          {
+            "name": "Gajuwaka",
+            "theaters": [
+              {
+                "name": "Mohini",
+                "location": "Visakhapatnam",
+                "capacity": 400
+              },
+              {
+                "name": "Kanyasri",
+                "location": "Visakhapatnam",
+                "capacity": 350
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "state": "Telangana",
+    "districts": [
+      {
+        "name": "Hyderabad",
+        "areas": [
+          {
+            "name": "Gachibowli",
+            "theaters": [
+              {
+                "name": "AMB Cinemas",
+                "location": "Hyderabad",
+                "capacity": 1000
+              },
+              {
+                "name": "Platinum Movietime",
+                "location": "Hyderabad",
+                "capacity": 300
+              }
+            ]
+          },
+          {
+            "name": "Kukatpally",
+            "theaters": [
+              {
+                "name": "PVR Forum",
+                "location": "Hyderabad",
+                "capacity": 500
+              },
+              {
+                "name": "Viswanath",
+                "location": "Hyderabad",
+                "capacity": 400
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "state": "Karnataka",
+    "districts": [
+      {
+        "name": "Bangalore Urban",
+        "areas": [
+          {
+            "name": "Koramangala",
+            "theaters": [
+              {
+                "name": "PVR Gold",
+                "location": "Bangalore",
+                "capacity": 200
+              },
+              {
+                "name": "INOX Nexus",
+                "location": "Bangalore",
+                "capacity": 400
+              }
+            ]
+          },
+          {
+            "name": "Whitefield",
+            "theaters": [
+              {
+                "name": "PVR Phoenix",
+                "location": "Bangalore",
+                "capacity": 600
+              },
+              {
+                "name": "Cinepolis Shantiniketan",
+                "location": "Bangalore",
+                "capacity": 500
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

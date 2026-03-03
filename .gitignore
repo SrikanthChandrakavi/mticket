@@ -1,0 +1,29 @@
+
+# General
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Backend (Java/Spring/Maven)
+backend/target/
+backend/uploads/
+backend/**/.env
+backend/**/application-local.properties
+backend/**/application-secret.properties
+backend/**/application-dev.properties
+backend/*.log
+
+# Frontend (Node/React)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/coverage/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
